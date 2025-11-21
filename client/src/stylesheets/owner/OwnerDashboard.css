@@ -1,0 +1,70 @@
+.owner-dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.owner-header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.subtext {
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Rating Summary Card */
+.rating-summary {
+  margin: 20px 0;
+  display: flex;
+  gap: 20px;
+}
+
+.rating-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 6px;
+  width: 250px;
+  background: #e2adad;
+  text-align: center;
+}
+
+.rating-card h2 {
+  margin-bottom: 10px;
+}
+
+.rating-score {
+  font-size: 40px;
+  font-weight: bold;
+  color: #e67e22;
+}
+
+/* Section Title */
+.section-title {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Table */
+.rating-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rating-table th,
+.rating-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+.rating-table th {
+  background: #b28888;
+  text-align: left;
+}
+
+.rating-table tr:hover {
+  background: #fafafa;
+}

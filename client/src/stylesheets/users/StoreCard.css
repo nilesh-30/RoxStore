@@ -1,0 +1,22 @@
+.store-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 6px;
+  background: white;
+  max-width: 350px;
+}
+
+.store-title {
+  margin: 0 0 5px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.rate-btn {
+  padding: 8px 14px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

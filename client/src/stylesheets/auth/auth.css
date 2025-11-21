@@ -1,0 +1,36 @@
+.auth-container {
+  max-width: 450px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 6px;
+  background: #d2b3b3;
+  margin-top: 15px;
+  text-align: left;
+}
+
+.auth-card label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.switch-link {
+  margin-top: 10px;
+  color: #007bff;
+  cursor: pointer;
+}
