@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import { useState } from "react";
+import "../../stylesheets/users/editRatingModal.css";
 
 const EditRatingModal = ({ isOpen, store, onClose, onSubmit }) => {
   const [rating, setRating] = useState(store?.userRating || "");

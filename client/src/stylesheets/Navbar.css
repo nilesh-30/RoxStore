@@ -1,0 +1,38 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 14px 24px;
+    background: #2e86c1;
+    color: white;
+    border-radius: 4px;
+}
+
+.header-logo {
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 20%;
+    display: flex;
+    gap: 20px
+}
+
+.nav-links a {
+    color: white;
+    right: 0;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}

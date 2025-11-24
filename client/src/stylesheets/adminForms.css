@@ -1,39 +1,49 @@
 .admin-form-container {
-  max-width: 600px;
-  margin: auto;
-  padding: 20px;
-  font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
 
 .admin-form-card {
-  border: 1px solid #ccc;
-  padding: 20px;
-  border-radius: 6px;
-  background: #d5abab;
-  margin-top: 15px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 6px;
+    background: #d5abab;
+    margin-top: 15px;
 }
 
 .admin-form-card label {
-  display: block;
-  margin-top: 12px;
-  font-weight: bold;
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
 }
 
 .admin-form-card input,
 .admin-form-card select {
-  width: 100%;
-  padding: 10px;
-  margin-top: 4px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
 }
 
 .btn.primary {
-  margin-top: 18px;
-  padding: 10px 16px;
-  background: #007bff;
-  color: #a48484;
-  border: none;
-  cursor: pointer;
-  border-radius: 4px;
+    margin-top: 18px;
+    padding: 10px 16px;
+    background: #007bff;
+    color: #a48484;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.error-text {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
 }

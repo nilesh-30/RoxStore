@@ -1,0 +1,15 @@
+.modal-overlay {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
